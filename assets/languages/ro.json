@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Adresa dispozitivului nu se potrivește cu cheia exportată.",
   "The connected Ledger belongs to another wallet.": "Ledger conectat aparține altui portofel.",
   "New version: {version}": "Versiune nouă: {version}",
-  "Frozen": "Înghețată"
+  "Frozen": "Înghețată",
+  "Search history…": "Caută în istoric…",
+  "Export CSV…": "Exportă CSV…"
 }

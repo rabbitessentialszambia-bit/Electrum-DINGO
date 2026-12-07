@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "მოწყობილობის მისამართი არ ემთხვევა ექსპორტირებულ გასაღებს.",
   "The connected Ledger belongs to another wallet.": "დაკავშირებული Ledger ეკუთვნის სხვა საფულეს.",
   "New version: {version}": "ახალი ვერსია: {version}",
-  "Frozen": "გაყინული"
+  "Frozen": "გაყინული",
+  "Search history…": "ისტორიაში ძიება…",
+  "Export CSV…": "CSV-ის ექსპორტი…"
 }

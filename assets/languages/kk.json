@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Құрылғы мекенжайы экспортталған кілтке сәйкес келмейді.",
   "The connected Ledger belongs to another wallet.": "Қосылған Ledger басқа әмиянға тиесілі.",
   "New version: {version}": "Жаңа нұсқа: {version}",
-  "Frozen": "Мұздатылған"
+  "Frozen": "Мұздатылған",
+  "Search history…": "Тарихтан іздеу…",
+  "Export CSV…": "CSV экспорттау…"
 }

@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Gailuaren helbidea ez dator bat esportatutako gakoarekin.",
   "The connected Ledger belongs to another wallet.": "Konektatutako Ledger beste zorro batena da.",
   "New version: {version}": "Bertsio berria: {version}",
-  "Frozen": "Izoztuta"
+  "Frozen": "Izoztuta",
+  "Search history…": "Bilatu historian…",
+  "Export CSV…": "Esportatu CSV…"
 }

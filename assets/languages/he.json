@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "כתובת המכשיר אינה תואמת למפתח המיוצא.",
   "The connected Ledger belongs to another wallet.": "ה- Ledger המחובר שייך לארנק אחר.",
   "New version: {version}": "גרסה חדשה: {version}",
-  "Frozen": "מוקפא"
+  "Frozen": "מוקפא",
+  "Search history…": "חיפוש בהיסטוריה…",
+  "Export CSV…": "ייצוא CSV…"
 }

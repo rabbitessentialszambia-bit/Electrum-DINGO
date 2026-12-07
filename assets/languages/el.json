@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Η διεύθυνση της συσκευής δεν ταιριάζει με το εξαγόμενο κλειδί.",
   "The connected Ledger belongs to another wallet.": "Το συνδεδεμένο Ledger ανήκει σε άλλο πορτοφόλι.",
   "New version: {version}": "Νέα έκδοση: {version}",
-  "Frozen": "Παγωμένο"
+  "Frozen": "Παγωμένο",
+  "Search history…": "Αναζήτηση στο ιστορικό…",
+  "Export CSV…": "Εξαγωγή CSV…"
 }

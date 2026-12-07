@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Hindi tumutugma ang address ng device sa na-export na key.",
   "The connected Ledger belongs to another wallet.": "Ang konektadong Ledger ay kabilang sa isa pang wallet.",
   "New version: {version}": "Bagong bersyon: {version}",
-  "Frozen": "Naka-freeze"
+  "Frozen": "Naka-freeze",
+  "Search history…": "Maghanap sa kasaysayan…",
+  "Export CSV…": "I-export ang CSV…"
 }

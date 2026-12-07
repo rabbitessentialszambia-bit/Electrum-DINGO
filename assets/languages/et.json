@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Seadme aadress ei ühti eksporditud võtmega.",
   "The connected Ledger belongs to another wallet.": "Ühendatud Ledger kuulub teise rahakotti.",
   "New version: {version}": "Uus versioon: {version}",
-  "Frozen": "Külmutatud"
+  "Frozen": "Külmutatud",
+  "Search history…": "Otsi ajaloost…",
+  "Export CSV…": "Ekspordi CSV…"
 }

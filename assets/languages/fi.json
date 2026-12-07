@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Laitteen osoite ei vastaa vietyä avainta.",
   "The connected Ledger belongs to another wallet.": "Yhdistetty Ledger kuuluu toiseen lompakkoon.",
   "New version: {version}": "Uusi versio: {version}",
-  "Frozen": "Jäädytetty"
+  "Frozen": "Jäädytetty",
+  "Search history…": "Hae historiasta…",
+  "Export CSV…": "Vie CSV…"
 }

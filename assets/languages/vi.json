@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Địa chỉ thiết bị không khớp với khóa đã xuất.",
   "The connected Ledger belongs to another wallet.": "Ledger được kết nối thuộc về một ví khác.",
   "New version: {version}": "Phiên bản mới: {version}",
-  "Frozen": "Đã đóng băng"
+  "Frozen": "Đã đóng băng",
+  "Search history…": "Tìm trong lịch sử…",
+  "Export CSV…": "Xuất CSV…"
 }

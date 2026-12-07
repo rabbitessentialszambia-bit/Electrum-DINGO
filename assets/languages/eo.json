@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "La aparato-adreso ne kongruas kun la eksportita ŝlosilo.",
   "The connected Ledger belongs to another wallet.": "La konektita Ledger apartenas al alia monujo.",
   "New version: {version}": "Nova versio: {version}",
-  "Frozen": "Frostigita"
+  "Frozen": "Frostigita",
+  "Search history…": "Serĉi en historio…",
+  "Export CSV…": "Eksporti CSV…"
 }

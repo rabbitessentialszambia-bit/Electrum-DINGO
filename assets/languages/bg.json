@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Адресът на устройството не съвпада с експортирания ключ.",
   "The connected Ledger belongs to another wallet.": "Свързаният Ledger принадлежи на друг портфейл.",
   "New version: {version}": "Нова версия: {version}",
-  "Frozen": "Замразено"
+  "Frozen": "Замразено",
+  "Search history…": "Търсене в историята…",
+  "Export CSV…": "Експорт в CSV…"
 }

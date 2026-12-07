@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Naslov naprave se ne ujema z izvoženim ključem.",
   "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugi denarnici.",
   "New version: {version}": "Nova različica: {version}",
-  "Frozen": "Zamrznjeno"
+  "Frozen": "Zamrznjeno",
+  "Search history…": "Išči po zgodovini…",
+  "Export CSV…": "Izvozi CSV…"
 }

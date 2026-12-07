@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "デバイス アドレスがエクスポートされたキーと一致しません。",
   "The connected Ledger belongs to another wallet.": "接続された Ledger は別のウォレットに属しています。",
   "New version: {version}": "新しいバージョン：{version}",
-  "Frozen": "凍結"
+  "Frozen": "凍結",
+  "Search history…": "履歴を検索…",
+  "Export CSV…": "CSVをエクスポート…"
 }

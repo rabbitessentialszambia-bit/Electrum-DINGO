@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Alamat peranti tidak sepadan dengan kunci yang dieksport.",
   "The connected Ledger belongs to another wallet.": "Ledger yang disambungkan adalah milik dompet lain.",
   "New version: {version}": "Versi baharu: {version}",
-  "Frozen": "Dibekukan"
+  "Frozen": "Dibekukan",
+  "Search history…": "Cari sejarah…",
+  "Export CSV…": "Eksport CSV…"
 }

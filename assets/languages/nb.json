@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Enhetsadressen samsvarer ikke med den eksporterte nøkkelen.",
   "The connected Ledger belongs to another wallet.": "Den tilkoblede Ledger tilhører en annen lommebok.",
   "New version: {version}": "Ny versjon: {version}",
-  "Frozen": "Fryst"
+  "Frozen": "Fryst",
+  "Search history…": "Søk i historikk…",
+  "Export CSV…": "Eksporter CSV…"
 }

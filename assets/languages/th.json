@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "ที่อยู่อุปกรณ์ไม่ตรงกับคีย์ที่ส่งออก",
   "The connected Ledger belongs to another wallet.": "Ledger ที่เชื่อมต่ออยู่นั้นเป็นของกระเป๋าเงินอื่น",
   "New version: {version}": "เวอร์ชันใหม่: {version}",
-  "Frozen": "ระงับการใช้"
+  "Frozen": "ระงับการใช้",
+  "Search history…": "ค้นหาประวัติ…",
+  "Export CSV…": "ส่งออก CSV…"
 }

@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Het apparaatadres komt niet overeen met de geëxporteerde sleutel.",
   "The connected Ledger belongs to another wallet.": "De aangesloten Ledger hoort bij een andere portemonnee.",
   "New version: {version}": "Nieuwe versie: {version}",
-  "Frozen": "Bevroren"
+  "Frozen": "Bevroren",
+  "Search history…": "Geschiedenis doorzoeken…",
+  "Export CSV…": "CSV exporteren…"
 }

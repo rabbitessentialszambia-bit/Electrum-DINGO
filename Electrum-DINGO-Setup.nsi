@@ -21,10 +21,11 @@ VIAddVersionKey "LegalCopyright" "Electrum-DINGO contributors"
 
 !define MUI_ICON "assets\dingocoin.ico"
 !define MUI_UNICON "assets\dingocoin.ico"
-!define MUI_HEADERIMAGE
-!define MUI_HEADERIMAGE_BITMAP "assets\dingocoin-small.bmp"
-!define MUI_HEADERIMAGE_BITMAP_STRETCH NoStretchNoCropNoAlign
 !define MUI_FINISHPAGE_RUN "$INSTDIR\Electrum-DINGO.exe"
+!define MUI_WELCOMEFINISHPAGE_BITMAP "assets\installer-sidebar.bmp"
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP "assets\installer-sidebar.bmp"
+!define MUI_WELCOMEFINISHPAGE_BITMAP_STRETCH FitControl
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP_STRETCH FitControl
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES

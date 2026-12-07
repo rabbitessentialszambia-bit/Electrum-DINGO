@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "設備位址與導出的密鑰不符。",
   "The connected Ledger belongs to another wallet.": "連接的 Ledger 屬於另一個錢包。",
   "New version: {version}": "新版本：{version}",
-  "Frozen": "已凍結"
+  "Frozen": "已凍結",
+  "Search history…": "搜尋歷史記錄…",
+  "Export CSV…": "匯出 CSV…"
 }

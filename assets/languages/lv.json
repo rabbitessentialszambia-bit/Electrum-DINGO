@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Ierīces adrese neatbilst eksportētajai atslēgai.",
   "The connected Ledger belongs to another wallet.": "Pieslēgtais Ledger pieder citam makam.",
   "New version: {version}": "Jauna versija: {version}",
-  "Frozen": "Iesaldēts"
+  "Frozen": "Iesaldēts",
+  "Search history…": "Meklēt vēsturē…",
+  "Export CSV…": "Eksportēt CSV…"
 }

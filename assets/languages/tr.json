@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Aygıt adresi dışa aktarılan anahtarla eşleşmiyor.",
   "The connected Ledger belongs to another wallet.": "Bağlı Ledger başka bir cüzdana ait.",
   "New version: {version}": "Yeni sürüm: {version}",
-  "Frozen": "Dondurulmuş"
+  "Frozen": "Dondurulmuş",
+  "Search history…": "Geçmişte ara…",
+  "Export CSV…": "CSV dışa aktar…"
 }

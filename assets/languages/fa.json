@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "آدرس دستگاه با کلید صادر شده مطابقت ندارد.",
   "The connected Ledger belongs to another wallet.": "Ledger متصل به کیف پول دیگری تعلق دارد.",
   "New version: {version}": "نسخهٔ جدید: {version}",
-  "Frozen": "مسدودشده"
+  "Frozen": "مسدودشده",
+  "Search history…": "جستجو در تاریخچه…",
+  "Export CSV…": "خروجی CSV…"
 }

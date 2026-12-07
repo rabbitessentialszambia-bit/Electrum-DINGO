@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "عنوان الجهاز لا يتطابق مع المفتاح المصدر.",
   "The connected Ledger belongs to another wallet.": "ينتمي Ledger المتصل إلى محفظة أخرى.",
   "New version: {version}": "إصدار جديد: {version}",
-  "Frozen": "مجمّد"
+  "Frozen": "مجمّد",
+  "Search history…": "البحث في السجل…",
+  "Export CSV…": "تصدير CSV…"
 }

@@ -65,7 +65,7 @@ exe = EXE(
     [],
     name='Electrum-DINGO',
     version=file_info('Electrum-DINGO.exe', 'Electrum-DINGO wallet for Dingocoin'),
-    icon=str(Path(sys.prefix) / 'Lib/site-packages/electrum/gui/icons/electrum.ico'),
+    icon=str(Path(SPECPATH) / 'assets/dingocoin.ico'),
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -84,7 +84,7 @@ portable = EXE(
     pyz, [entry for entry in a.scripts if entry[0] != 'dingo_qt'],
     a.binaries, a.datas, [], name=portable_name,
     version=file_info(portable_name + '.exe', 'Electrum-DINGO portable wallet for Dingocoin'),
-    icon=str(Path(sys.prefix) / 'Lib/site-packages/electrum/gui/icons/electrum.ico'),
+    icon=str(Path(SPECPATH) / 'assets/dingocoin.ico'),
     console=False, upx=True,
 )
 

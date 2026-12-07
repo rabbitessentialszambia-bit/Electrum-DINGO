@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "උපාංග ලිපිනය අපනයනය කළ යතුරට නොගැලපේ.",
   "The connected Ledger belongs to another wallet.": "සම්බන්ධිත Ledger වෙනත් මුදල් පසුම්බියකට අයත් වේ.",
   "New version: {version}": "නව අනුවාදය: {version}",
-  "Frozen": "අගුළු දමා ඇත"
+  "Frozen": "අගුළු දමා ඇත",
+  "Search history…": "ඉතිහාසය සොයන්න…",
+  "Export CSV…": "CSV නිර්යාත කරන්න…"
 }

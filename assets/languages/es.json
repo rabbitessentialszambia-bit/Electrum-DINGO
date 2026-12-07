@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "La dirección del dispositivo no coincide con la clave exportada.",
   "The connected Ledger belongs to another wallet.": "El Ledger conectado pertenece a otra billetera.",
   "New version: {version}": "Nueva versión: {version}",
-  "Frozen": "Congelada"
+  "Frozen": "Congelada",
+  "Search history…": "Buscar en el historial…",
+  "Export CSV…": "Exportar CSV…"
 }

@@ -48,3 +48,13 @@ The build fetches the pinned libsecp256k1 sources and verifies their SHA-256 bef
 The AltForge application code is licensed under the [MIT License](LICENSE). The Windows distribution includes GPLv3 PyQt6 and other third-party components. The combined distribution is provided under GPLv3, with each component retaining its own license. See [dependency sources and versions](DEPENDENCIES.md) and the [license texts](licenses/).
 
 Interface translations include strings from the Electrum 4.8.4 locale catalogs and machine-assisted translations for wallet-specific terms. Corrections to individual languages are welcome.
+
+## 0.1.2: history search and CSV export
+
+The History tab now has a case-insensitive search field for transaction IDs, descriptions and displayed values. Clearing the search restores the full history. The filter remains applied after synchronization and label changes.
+
+**Export CSV** saves the currently visible transactions to a local UTF-8 CSV file that can be opened in Excel or LibreOffice. Clear the search first to export all loaded transactions. Columns: transaction ID, UTC timestamp (blank for unconfirmed transactions), confirmation count, description, net wallet amount, running wallet balance and currency. Amounts use eight decimal places, independent of display settings; outgoing net amounts include fees. Running balances refer to the full history, even when filtered. The export reflects the wallet's currently loaded history, not an independently verified accounting report.
+
+Export does not include recovery phrases or private keys. Descriptions beginning with spreadsheet formula characters are escaped. A failed write leaves an existing destination file intact. Search and export work locally and do not send data to another service. The new controls follow the existing system-language selection.
+
+Windows appearance: coin-specific icons in both EXEs and a matching installer sidebar. Qt controls use complete light/dark palettes following the system theme. Send and receive forms grow with the window and wrap long labels.

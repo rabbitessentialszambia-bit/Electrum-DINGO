@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Adresa uređaja ne odgovara izvezenom ključu.",
   "The connected Ledger belongs to another wallet.": "Povezani Ledger pripada drugom novčaniku.",
   "New version: {version}": "Nova verzija: {version}",
-  "Frozen": "Zamrznuto"
+  "Frozen": "Zamrznuto",
+  "Search history…": "Pretraži povijest…",
+  "Export CSV…": "Izvezi CSV…"
 }

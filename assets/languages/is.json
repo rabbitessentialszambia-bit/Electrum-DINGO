@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Heimilisfang tækisins passar ekki við útflutta lykilinn.",
   "The connected Ledger belongs to another wallet.": "Tengda Ledger tilheyrir öðru veski.",
   "New version: {version}": "Ný útgáfa: {version}",
-  "Frozen": "Fryst"
+  "Frozen": "Fryst",
+  "Search history…": "Leita í ferli…",
+  "Export CSV…": "Flytja út CSV…"
 }

@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "சாதன முகவரி ஏற்றுமதி செய்யப்பட்ட விசையுடன் பொருந்தவில்லை.",
   "The connected Ledger belongs to another wallet.": "இணைக்கப்பட்ட Ledger மற்றொரு பணப்பையைச் சேர்ந்தது.",
   "New version: {version}": "புதிய பதிப்பு: {version}",
-  "Frozen": "முடக்கப்பட்டது"
+  "Frozen": "முடக்கப்பட்டது",
+  "Search history…": "வரலாற்றில் தேடு…",
+  "Export CSV…": "CSV ஏற்றுமதி…"
 }

@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Սարքի հասցեն չի համապատասխանում արտահանված բանալիին:",
   "The connected Ledger belongs to another wallet.": "Միացված Ledger -ը պատկանում է մեկ այլ դրամապանակի:",
   "New version: {version}": "Նոր տարբերակ: {version}",
-  "Frozen": "Սառեցված"
+  "Frozen": "Սառեցված",
+  "Search history…": "Որոնել պատմության մեջ…",
+  "Export CSV…": "Արտահանել CSV…"
 }

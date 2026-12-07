@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "डिवाइस का पता निर्यात की गई कुंजी से मेल नहीं खाता।",
   "The connected Ledger belongs to another wallet.": "कनेक्टेड Ledger दूसरे वॉलेट का है।",
   "New version: {version}": "नया संस्करण: {version}",
-  "Frozen": "फ़्रीज़ किया गया"
+  "Frozen": "फ़्रीज़ किया गया",
+  "Search history…": "इतिहास में खोजें…",
+  "Export CSV…": "CSV निर्यात करें…"
 }

@@ -252,5 +252,7 @@
   "The device address does not match the exported key.": "Cihaz ünvanı ixrac edilmiş açarla uyğun gəlmir.",
   "The connected Ledger belongs to another wallet.": "Qoşulmuş Ledger başqa pul kisəsinə məxsusdur.",
   "New version: {version}": "Yeni versiya: {version}",
-  "Frozen": "Dondurulmuş"
+  "Frozen": "Dondurulmuş",
+  "Search history…": "Tarixçədə axtar…",
+  "Export CSV…": "CSV ixrac et…"
 }

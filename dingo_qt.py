@@ -1,6 +1,8 @@
 """Qt desktop interface for Electrum-DINGO mainnet."""
 from dingo_i18n import set_ui_language, tr
 import argparse
+from history_tools import HistoryPanel, EXPORT_ROLE
+from qt_appearance import configure_appearance
 import http.client
 from datetime import datetime
 import os
@@ -112,9 +114,10 @@ class MainWindow(W.QMainWindow):
         self.outputs.itemChanged.connect(self.toggle_coin_freeze)
         self.contacts = table([tr("Name"), tr("Address")], 1)
         self.contacts.itemDoubleClicked.connect(lambda item, _: self.pay_to(item.text(1)))
+        self.history_panel = HistoryPanel(self.history, "DINGO")
         self.pages = {}
         for key, name, widget in [
-            ("history", tr("History"), self.history), ("send", tr("Send"), self.send_page()),
+            ("history", tr("History"), self.history_panel), ("send", tr("Send"), self.send_page()),
             ("receive", tr("Receive"), self.receive_page()), ("addresses", tr("Addresses"), self.addresses),
             ("coins", tr("Coins"), self.outputs), ("contacts", tr("Contacts"), self.contacts_page()),
             ("console", tr("Console"), self.console_page()),
@@ -204,6 +207,8 @@ class MainWindow(W.QMainWindow):
         page = W.QWidget()
         box = W.QVBoxLayout(page)
         form = W.QFormLayout()
+        form.setFieldGrowthPolicy(W.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
+        form.setRowWrapPolicy(W.QFormLayout.RowWrapPolicy.WrapLongRows)
         self.payto, self.description, self.amount = W.QLineEdit(), W.QLineEdit(), W.QLineEdit()
         self.payto.setPlaceholderText(tr("Dingocoin {network} address").format(network=self.wallet.network))
         form.addRow(tr("Recipient"), self.payto)
@@ -226,6 +231,8 @@ class MainWindow(W.QMainWindow):
         top = W.QHBoxLayout()
         left = W.QVBoxLayout()
         form = W.QFormLayout()
+        form.setFieldGrowthPolicy(W.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
+        form.setRowWrapPolicy(W.QFormLayout.RowWrapPolicy.WrapLongRows)
         self.recv_desc, self.recv_amount, self.recv_address = W.QLineEdit(), W.QLineEdit(), W.QLineEdit()
         self.recv_address.setReadOnly(True)
         self.recv_address.setText(self.wallet.address(0, 0))
@@ -410,8 +417,13 @@ class MainWindow(W.QMainWindow):
             item.setData(0, Qt.ItemDataRole.UserRole, tx)
             if delta < 0:
                 item.setForeground(2, QtGui.QColor("#bd3838"))
+            item.setData(0, EXPORT_ROLE, {
+                "txid": tx["txid"], "timestamp": tx.get("blockTime") if confirms else None,
+                "confirmations": confirms, "description": label, "amount": delta, "balance": running,
+            })
             self.history.addTopLevelItem(item)
             running -= delta
+        self.history_panel.apply_filter()
         self.addresses.clear()
         address_rows = list(s.addresses)
         for branch in (() if self.wallet.keys.entries else (0, 1)):
@@ -690,6 +702,8 @@ class MainWindow(W.QMainWindow):
         dlg.setWindowTitle(tr("Transaction"))
         box = W.QVBoxLayout(dlg)
         form = W.QFormLayout()
+        form.setFieldGrowthPolicy(W.QFormLayout.FieldGrowthPolicy.ExpandingFieldsGrow)
+        form.setRowWrapPolicy(W.QFormLayout.RowWrapPolicy.WrapLongRows)
         box.addLayout(form)
         txid = W.QLineEdit(tx["txid"])
         txid.setReadOnly(True)
@@ -830,6 +844,7 @@ def main(portable=False):
     args = parser.parse_args()
     root = args.datadir.resolve()
     app = W.QApplication([])
+    configure_appearance(app)
     app.setApplicationName("Electrum-DINGO")
     app.setWindowIcon(QtGui.QIcon(str(DINGO_LOGO)))
     translator = QtCore.QTranslator(app)
