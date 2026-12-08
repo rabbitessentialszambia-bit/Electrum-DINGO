@@ -1,6 +1,6 @@
 # Electrum-DINGO
 
-Electrum-DINGO is an independent Windows desktop wallet for Dingocoin (DINGO) mainnet. It uses Python, Qt and components from the Electrum Bitcoin wallet. It connects to Dingocoin Electrum servers over TLS. The server supplies history and confirmations. The wallet verifies the network genesis and the Dingocoin Core checkpoint at height 1,420,369 and does not independently validate the full header chain for each transaction.
+Electrum-DINGO is an independent Windows desktop wallet for Dingocoin (DINGO) mainnet. It uses Python, Qt and components from the Electrum Bitcoin wallet. It connects to Dingocoin Electrum servers over TLS. The server supplies history and confirmations. The wallet verifies the network genesis and  the Dingocoin Core checkpoint at height 1,420,369 and does not independently validate the full header chain for each transaction.
 
 ## Windows downloads
 
